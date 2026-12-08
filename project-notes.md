@@ -10,3 +10,9 @@ Crear una aplicación para administrar mis finanzas personales.
 - Registrar gastos.
 - Consultar balance.
 - Clasificar movimientos por categorías.
+
+## Tecnologias
+
+-Python
+-Git y GitHub
+-SQlite
